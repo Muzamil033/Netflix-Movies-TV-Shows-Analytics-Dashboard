@@ -1,5 +1,3 @@
-# Netflix-Movies-TV-Shows-Analytics-Dashboard
-
 # 🎬 Netflix Movies & TV Shows Analytics Dashboard | Power BI
 
 ## 📌 Project Overview
